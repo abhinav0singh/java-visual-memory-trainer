@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Java Visual Memory Trainer</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="app-container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="logo">
+            <h1>☕ Java Memory Trainer</h1>
+            <p>Visual Coding Labs</p>
+        </div>
+
+        <div class="mode-panel">
+
+            <button id="studyModeBtn"
+                    class="mode-btn active">
+                📖 Study Mode
+            </button>
+
+            <button id="examModeBtn"
+                    class="mode-btn">
+                🧠 Exam Mode
+            </button>
+
+        </div>
+
+        <h3 class="program-title">
+            Programs
+        </h3>
+
+        <div id="programList"
+             class="program-list">
+        </div>
+
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="workspace">
+
+        <!-- TOPBAR -->
+        <header class="topbar">
+
+            <div class="current-program">
+                <h2 id="programName">
+                    Select Program
+                </h2>
+            </div>
+
+            <div class="toolbar">
+
+                <button id="resetBtn"
+                        class="secondary-btn">
+                    Reset
+                </button>
+
+                <button id="checkBtn"
+                        class="primary-btn">
+                    Check Code
+                </button>
+
+                <button id="revealBtn"
+                        class="success-btn">
+                    Reveal Code
+                </button>
+
+            </div>
+
+        </header>
+
+        <!-- SPLIT PANELS -->
+        <section class="panels">
+
+            <!-- PROBLEM -->
+            <div class="panel">
+
+                <div class="panel-header">
+                    Problem Statement
+                </div>
+
+                <div id="problemStatement"
+                     class="panel-body">
+                </div>
+
+            </div>
+
+            <!-- PALETTE -->
+            <div class="panel">
+
+                <div class="panel-header">
+                    Block Palette
+                </div>
+
+                <div id="palette"
+                     class="palette">
+                </div>
+
+            </div>
+
+            <!-- CANVAS -->
+            <div class="panel">
+
+                <div class="panel-header">
+                    Code Canvas
+                </div>
+
+                <div id="canvas"
+                     class="canvas">
+
+                    <div class="canvas-placeholder">
+                        Drag Blocks Here
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+<!-- MODAL -->
+<div id="codeModal"
+     class="modal">
+
+    <div class="modal-content">
+
+        <div class="modal-header">
+
+            <h2>
+                Complete Java Code
+            </h2>
+
+            <button id="closeModal">
+                ✕
+            </button>
+
+        </div>
+
+        <pre id="modalCode"></pre>
+
+    </div>
+
+</div>
+
+<!-- SUCCESS OVERLAY -->
+<div id="successOverlay"
+     class="success-overlay">
+
+    <div class="success-card">
+
+        <h1>🎉 Correct!</h1>
+
+        <p>
+            Program Mastered
+        </p>
+
+    </div>
+
+</div>
+
+<!-- CONFETTI LAYER -->
+<div id="confettiContainer"
+     class="confetti-container">
+</div>
+
+<!-- DRAG INSERTION LINE -->
+<div id="dropIndicator"
+     class="drop-indicator">
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
